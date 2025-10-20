@@ -1,0 +1,14 @@
+--- WYNIKI ANALIZY SEKWEJCI LICZB ---
+Liczby wprowadzone: [3, 4, 5, 34]
+Liczby w odwrotnej kolejności: [34, 5, 4, 3]
+-------------------------------------
+Liczb wprowadzonych: 4
+Suma: 46
+Średnia: 11.50
+Największa: 34
+Najmniejsza: 3
+Dodatnie: 4, Ujemne: 0, Zera: 0
+Wariancja: 225.67
+Odchylenie standardowe: 15.02
+-------------------------------------
+
